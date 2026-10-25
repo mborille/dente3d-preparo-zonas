@@ -1,5 +1,7 @@
 # Dente 3D com Preparo por Zonas (dente3d-preparo-zonas)
 
+Abrir no navegador: [mborille.github.io/dente3d-preparo-zonas/dente3d-preparo-zonas.html](https://mborille.github.io/dente3d-preparo-zonas/dente3d-preparo-zonas.html)
+
 Dente 3D que gira com o mouse ou o dedo. Para cada terço da face vestibular (cervical, médio e incisal) você informa a espessura de esmalte e o desgaste, e o app mostra o esmalte que sobra, a dentina exposta e a espessura final da cerâmica, no modelo 3D e em um corte lateral. Funciona com incisivo central, incisivo lateral e canino superiores. Tudo no navegador, sem enviar dados a servidor.
 
 ## Arquivos

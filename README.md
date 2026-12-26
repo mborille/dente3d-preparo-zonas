@@ -4,6 +4,14 @@ Abrir no navegador: [mborille.github.io/dente3d-preparo-zonas/dente3d-preparo-zo
 
 Dente 3D que gira com o mouse ou o dedo. Para cada terço da face vestibular (cervical, médio e incisal) você informa a espessura de esmalte e o desgaste, e o app mostra o esmalte que sobra, a dentina exposta e a espessura final da cerâmica, no modelo 3D e em um corte lateral. Funciona com incisivo central, incisivo lateral e canino superiores. Tudo no navegador, sem enviar dados a servidor.
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/dente3d-preparo-zonas/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636817](https://doi.org/10.5281/zenodo.25636817)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34717218](https://doi.org/10.6084/m9.figshare.34717218)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Arquivos
 
 - `dente3d-preparo-zonas.html`: app de um arquivo só. Abra no navegador (computador ou celular).

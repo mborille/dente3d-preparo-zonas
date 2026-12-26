@@ -7,6 +7,7 @@ doi: 10.6084/m9.figshare.34717218
 date-released: 2026-10-20
 license: MIT
 repository-code: "https://github.com/mborille/dente3d-preparo-zonas"
+url: "https://www.lentedecontatodental.poa.br/dente3d-preparo-zonas/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -19,3 +20,18 @@ keywords:
   - modelo 3D
   - open source software
 abstract: "Dente 3D interativo que mostra, por terço da face vestibular (cervical, médio e incisal), o esmalte restante, a dentina exposta e a espessura da cerâmica a partir do esmalte e do desgaste informados, com corte lateral esquemático. Aplicativo HTML independente com núcleo testado. Modelo paramétrico genérico e ferramenta de estudo, sem validação clínica."
+references:
+  - type: article
+    status: preprint
+    title: "An interactive parametric 3D tooth model for explaining zonal enamel, reduction and ceramic thickness"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636817
+    url: "https://doi.org/10.5281/zenodo.25636817"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."

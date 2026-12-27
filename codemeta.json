@@ -1,0 +1,52 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Dente 3D com Preparo por Zonas: esmalte, desgaste e cerâmica no modelo tridimensional",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34717218",
+  "description": "Dente 3D interativo que mostra, por terço da face vestibular (cervical, médio e incisal), o esmalte restante, a dentina exposta e a espessura da cerâmica a partir do esmalte e do desgaste informados, com corte lateral esquemático. Aplicativo HTML independente com núcleo testado. Modelo paramétrico genérico e ferramenta de estudo, sem validação clínica.",
+  "codeRepository": "https://github.com/mborille/dente3d-preparo-zonas",
+  "url": "https://www.lentedecontatodental.poa.br/dente3d-preparo-zonas/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-20",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "odontologia",
+    "lentes de contato dentais",
+    "laminados cerâmicos",
+    "preparo dental",
+    "modelo 3D",
+    "open source software"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636817",
+    "identifier": "https://doi.org/10.5281/zenodo.25636817",
+    "name": "An interactive parametric 3D tooth model for explaining zonal enamel, reduction and ceramic thickness",
+    "url": "https://doi.org/10.5281/zenodo.25636817",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/dente3d-preparo-zonas/"
+  ]
+}
